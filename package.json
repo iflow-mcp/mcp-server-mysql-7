@@ -1,5 +1,5 @@
 {
-  "name": "@yuru-sha/mcp-server-mysql",
+  "name": "@iflow-mcp/mcp-mysql",
   "version": "0.1.3",
   "description": "MCP server for interacting with MySQL databases",
   "license": "MIT",
